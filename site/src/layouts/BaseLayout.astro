@@ -9,7 +9,7 @@ interface Props {
   image?: string;
 }
 
-const { title, description = 'Giovanni Claudio, Senior Principal Software Engineer and AI-Video Technical Lead at Medtronic Digital Surgery.', image } = Astro.props;
+const { title, description = 'Giovanni Claudio, Senior Principal Software Engineer at Medtronic Digital Surgery, building real-time computer vision, AI and video systems for surgical robotics.', image } = Astro.props;
 const ogImage = image ? new URL(image, Astro.site).toString() : undefined;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const contact = getContact();
